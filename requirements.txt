@@ -1,0 +1,5 @@
+google-genai
+qdrant-client
+pypdf
+langchain-text-splitters
+python-dotenv
